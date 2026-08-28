@@ -1,0 +1,19 @@
+# Rebuildable processing intermediates (about 11 GB locally)
+/work/
+
+# Original camera files remain on the SD card
+*.CR2
+*.cr2
+*.CR2.ppm
+*.cr2.ppm
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and operating-system artifacts
+.DS_Store
+*~
+*.swp
